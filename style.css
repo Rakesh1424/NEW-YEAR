@@ -1,0 +1,8 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#07060f}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#g{pointer-events:none;filter:blur(8px) saturate(1.4);opacity:.6;mix-blend-mode:screen}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:8px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;font:600 20px "Dancing Script","Snell Roundhand","Segoe Script","Brush Script MT",cursive;color:#ffe9c7}
+#hint{margin:0 0 6px;min-height:1.3em}
+button{pointer-events:auto;font:inherit;font-size:18px;color:#ffcf7a;background:#ffffff0d;border:1px dashed #ffcf7a;border-radius:10px;padding:4px 14px;margin:0 4px;backdrop-filter:blur(6px);cursor:pointer}
+button:focus-visible{outline:2px solid #ff5a8a}
+[hidden]{display:none}
